@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /admin
 Disallow: /api/
-Sitemap: https://naminaths.github.io/sitemap.xml
+Sitemap: https://naminath.my.id/sitemap.xml
